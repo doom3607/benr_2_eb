@@ -13217,12 +13217,33 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
@@ -13265,12 +13286,33 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
@@ -13316,12 +13358,36 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			NOT = { has_valid_civic = civic_environmentalist }
+			# Mod - Basic Ordinary Origins
+			NOT = { has_origin = BOO_origin_one_with_nature }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
@@ -13364,12 +13430,33 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			has_origin = origin_here_be_dragons
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 	}
 	format = "{AofB{<religious_order_noun> <the_art> {<oow_dragon_noun>}}}"
@@ -13407,12 +13494,33 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			has_origin = origin_here_be_dragons
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 	}
 	format = "{AofB{<religious_order_noun> <the_art> {<awesome_adj> {<oow_dragon_noun>}}}}"
@@ -13450,12 +13558,33 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
@@ -13498,12 +13627,33 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_militarist }
+			NOT = { has_ethic = ethic_absolute_militarist }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
@@ -13550,12 +13700,37 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			OR = {
+				has_ethic = ethic_militarist
+				has_ethic = ethic_fanatic_militarist
+				has_ethic = ethic_absolute_militarist
+				has_valid_civic = civic_crusader_spirit
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
@@ -13602,12 +13777,37 @@ empire_name_format = {
 			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
-			is_nomadic = no
 			add = 5
 			OR = {
 				has_ethic = ethic_fanatic_spiritualist
 				has_ethic = ethic_absolute_spiritualist
 			}
+			is_nomadic = no
+			NOT = { has_origin = origin_here_be_dragons }
+			OR = {
+				has_government = gov_holy_tribunal
+				has_government = gov_subversive_cult
+				has_government = gov_theocratic_dictatorship
+				has_government = gov_theocratic_oligarchy
+				# Mod - More Authorities
+				has_government = gov_subversive_cult_fam
+			}
+			OR = {
+				has_ethic = ethic_militarist
+				has_ethic = ethic_fanatic_militarist
+				has_ethic = ethic_absolute_militarist
+				has_valid_civic = civic_crusader_spirit
+			}
+			NOT = { has_ethic = ethic_fanatic_pacifist }
+			NOT = { has_ethic = ethic_absolute_pacifist }
+			NOT = { has_ethic = ethic_fanatic_xenophile }
+			NOT = { has_ethic = ethic_absolute_xenophile }
+			NOT = { has_ethic = ethic_fanatic_xenophobe }
+			NOT = { has_ethic = ethic_absolute_xenophobe }
+			is_pirate = no
+			is_primitive = no
+			NOT = { is_country_type = fallen_empire }
+			NOT = { is_country_type = awakened_fallen_empire }
 		}
 		modifier = {
 			is_nomadic = no
